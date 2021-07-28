@@ -1,4 +1,4 @@
-- [Checkbox](./components/Checkbox.md)
+- [[Checkbox]]
 
 ## Checkbox
 ![Checkbox](./assets/checkbox.png)  
