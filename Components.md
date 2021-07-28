@@ -1,6 +1,4 @@
-# Components
-- [Components](#components)
-  - [Checkbox](#checkbox)
+- [Checkbox](#checkbox)
 
 ## Checkbox
 ![Checkbox](./assets/checkbox.png)
