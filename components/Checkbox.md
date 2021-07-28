@@ -1,6 +1,6 @@
 # Checkbox
 
-![Checkbox](../assets/checkbox.png)  
+![Checkbox](./assets/checkbox.png)  
 ### schema
 ```json
 {
