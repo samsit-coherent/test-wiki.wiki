@@ -1,0 +1,17 @@
+# Checkbox
+
+![Checkbox](../assets/checkbox.png)  
+### schema
+```json
+{
+  "type": "Control",
+  "scope": "#/properties/checkbox",
+  "options": {
+    "component": "checkbox"
+  }
+}
+```
+### uischema
+```json
+
+```
