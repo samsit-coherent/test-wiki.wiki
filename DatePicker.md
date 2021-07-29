@@ -1,4 +1,4 @@
-## Properties
+## Configuration
 | Property | Schema | Required | Value(s)  |
 | -------- | ------ | -------- | ------ |
 | type     | data   | true     | string |
