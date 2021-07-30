@@ -1,4 +1,7 @@
-- [[Component]]
+
+- [[Layouts]]
+
+- Components
   - [[Checkbox]]
   - [[DatePicker]]
   - [[Horizontal Rule]]
