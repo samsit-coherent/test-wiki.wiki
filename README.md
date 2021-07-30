@@ -29,7 +29,7 @@
     ```
 
 ## Usage
-  ```javascript
+  ```jsx
   import { useState } from 'react';
   import FormBuilder from '@form-builder/core';
   import { renderer, cell } from '@form-builder/renderer-antd';

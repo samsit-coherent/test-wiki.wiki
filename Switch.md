@@ -3,9 +3,9 @@
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | boolean |
 | component | ui     | true     | switch |
-| checkedContent.icon | ui | false | asdfadsfas |
+| checkedContent.icon | ui | false | CheckOutlined \| CheckCircleOutlined \| CheckSquareOutlined |
 | checkedContent.text | ui | false | `string` |
-| unCheckedContent.icon | ui | false | asdfadsfas |
+| unCheckedContent.icon | ui | false | CloseOutlined \| CloseCircleOutlined \| CloseSquareOutlined |
 | unCheckedContent.text | ui | false | `string` |
 
 ## Example
@@ -33,88 +33,51 @@
 #### Data
 ```json
 {
-  "sample_slider": true
+  "sample_switch": true
 }
 ```
 #### Result
-![Slider](./assets/slider_default.png)
+![Switch checked](./assets/switch_default_checked.png)  
+![Switch unchecked](./assets/switch_default_unchecked.png)
 
-## Variation: With input
+## Variation: Switch with icon
 #### UI Schema
 ```json
 {
   "type": "Control",
-  "scope": "#/properties/sample_slider",
+  "scope": "#/properties/sample_switch",
   "options": {
     "component": "slider",
-    "showInput": true
-  }
-}
-```
-#### Result
-![Slider with input](./assets/slider_input.png)
-
-## Variation: With step
-#### UI Schema
-```json
-{
-  "type": "Control",
-  "scope": "#/properties/sample_slider",
-  "options": {
-    "component": "slider",
-    "step": 10
-  }
-}
-```
-#### Result
-![Slider with step](./assets/slider_step.gif)
-
-## Variation: With marks
-#### UI Schema
-```json
-{
-  "type": "Control",
-  "scope": "#/properties/sample_slider",
-  "options": {
-    "component": "slider",
-    "marks": [1, 2, 3, 4, 5]
-  }
-}
-```
-#### Result
-![Slider with marks](./assets/slider_marks.gif)
-
-## Variation: With mark number formatting
-#### UI Schema
-```json
-{
-  "type": "Control",
-  "scope": "#/properties/sample_slider",
-  "options": {
-    "component": "slider",
-    "marks": [1000, 2000, 3000, 4000, 5000],
-    "markOptions": {
-      "style": "currency",
-      "currency": "JPY"
+    "checkedContent": {
+      "icon": "CheckOutlined"
+    },
+    "unCheckedContent": {
+      "icon": "CloseOutlined"
     }
   }
 }
 ```
 #### Result
-![Slider with mark options](./assets/slider_markoptions.png)
+![Switch with icon checked](./assets/switch_icon_checked.png)  
+![Switch with icon unchecked](./assets/switch_icon_unchecked.png)
 
-## Variation: With relative marks
+## Variation: Switch with text
 #### UI Schema
 ```json
 {
   "type": "Control",
-  "scope": "#/properties/sample_slider",
+  "scope": "#/properties/sample_switch",
   "options": {
     "component": "slider",
-    "marks": [10, 20, 30, 40, 50],
-    "markType": "relative"
+    "checkedContent": {
+      "text": "Yes"
+    },
+    "unCheckedContent": {
+      "text": "No"
+    }
   }
 }
 ```
 #### Result
-![Slider with relative marks](./assets/slider_relativemarks.png)
+![Switch with text checked](./assets/switch_text_checked.png)  
+![Switch with text unchecked](./assets/switch_text_unchecked.png)
