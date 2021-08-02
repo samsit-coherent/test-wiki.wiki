@@ -3,7 +3,7 @@
 | --------- | ------ | -------- | -------- |
 | type      | data   | true     | null     |
 | description | data | true     | `string` |
-| component | ui     | true     | static   |
+| options.component | ui | true | static   |
 
 ## Example
 #### Schema

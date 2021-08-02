@@ -20,7 +20,7 @@
 | elements  | ui     | true     | `Array<Group>` |
 
 ## Group (Sub-section)
-`Group` is treated as `Sub-section`. It should sit inside .
+`Group` is treated as `Sub-section`. It should sit inside `Section`.
 
 ### Configuration
 | Property  | Schema | Required | Value(s)   |

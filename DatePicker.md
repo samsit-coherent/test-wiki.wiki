@@ -3,7 +3,7 @@
 | -------- | ------ | -------- | ------ |
 | type     | data   | true     | string |
 | format   | data   | true     | date   |
-| picker   | ui     | false    | date \| month \| year |
+| options.picker | ui | false  | date \| month \| year |
 | format   | ui     | false    | [syntax reference](https://momentjs.com/docs/#/displaying/format/) |
 
 ## Example

@@ -2,13 +2,13 @@
 | Property  | Schema | Required | Value(s)   |
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | null  |
-| component | ui     | true     | inlineFrame |
-| src       | ui     | true     | `valid url` |
-| height    | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/height#syntax) |
-| width     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/width#syntax) |
-| borderWidth     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-width#syntax) |
-| borderColor     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color#syntax) |
-| borderStyle     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#syntax) |
+| options.component | ui | true | inlineFrame |
+| options.src | ui   | true     | `valid url` |
+| options.height | ui | false   | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/height#syntax) |
+| options.width | ui | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/width#syntax) |
+| options.borderWidth | ui | false | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-width#syntax) |
+| options.borderColor | ui | false | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color#syntax) |
+| options.borderStyle | ui | false | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#syntax) |
 
 ## Example
 #### Schema

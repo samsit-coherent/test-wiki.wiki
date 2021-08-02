@@ -2,7 +2,7 @@
 | Property  | Schema | Required | Value      |
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | boolean  |
-| component | ui     | true     | checkbox |
+| options.component | ui | true | checkbox |
 
 ## Example
 #### Schema

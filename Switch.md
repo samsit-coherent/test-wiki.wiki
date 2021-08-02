@@ -2,11 +2,11 @@
 | Property  | Schema | Required | Value(s)   |
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | boolean |
-| component | ui     | true     | switch |
-| checkedContent.icon | ui | false | CheckOutlined \| CheckCircleOutlined \| CheckSquareOutlined |
-| checkedContent.text | ui | false | `string` |
-| unCheckedContent.icon | ui | false | CloseOutlined \| CloseCircleOutlined \| CloseSquareOutlined |
-| unCheckedContent.text | ui | false | `string` |
+| options.component | ui | true | switch |
+| options.checkedContent.icon | ui | false | CheckOutlined \| CheckCircleOutlined \| CheckSquareOutlined |
+| options.checkedContent.text | ui | false | `string` |
+| options.unCheckedContent.icon | ui | false | CloseOutlined \| CloseCircleOutlined \| CloseSquareOutlined |
+| options.unCheckedContent.text | ui | false | `string` |
 
 ## Example
 #### Schema

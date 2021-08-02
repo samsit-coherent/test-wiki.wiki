@@ -3,12 +3,12 @@
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | string     |
 | maxLength | data   | false    | `number`   |
-| multi     | ui     | true     | true       |
-| allowClear | ui    | false    | `boolean`  |
-| rows      | ui     | false    | `number`   |
-| showCount | ui     | false    | `boolean`  |
-| placeholder | ui   | false    | `string`   |
-| autoSize  | ui     | false    | `boolean \| { minRows: number; maxRows: number; }` |
+| options.multi | ui | true     | true       |
+| options.allowClear | ui | false | `boolean`  |
+| options.rows | ui  | false    | `number`   |
+| options.showCount | ui | false | `boolean`  |
+| options.placeholder | ui | false | `string`   |
+| options.autoSize | ui | false | `boolean \| { minRows: number; maxRows: number; }` |
 
 ## Example
 #### Schema

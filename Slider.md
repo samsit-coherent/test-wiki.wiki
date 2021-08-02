@@ -4,12 +4,12 @@
 | type      | data   | true     | number \| integer |
 | minimum   | data   | true     | `number` |
 | maximum   | data   | true     | `number` |
-| component | ui     | true     | slider |
-| step      | ui     | false    | `number` |
-| marks     | ui     | false    |`Array<number>` |
-| markOptions | ui   | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat#parameters) |
-| markType  | ui     | false    | absolute \| relative |
-| showInput | ui     | false    | `boolean` |
+| options.component | ui | true | slider |
+| options.step | ui  | false    | `number` |
+| options.marks | ui | false    |`Array<number>` |
+| options.markOptions | ui | false | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat#parameters) |
+| options.markType | ui | false | absolute \| relative |
+| options.showInput | ui | false | `boolean` |
 
 
 ## Example

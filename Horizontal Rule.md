@@ -2,9 +2,9 @@
 | Property  | Schema | Required | Value(s)   |
 | --------- | ------ | -------- | ---------- |
 | type      | data   | true     | null  |
-| component | ui     | true     | horizontalRule |
-| style     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-top-style#syntax) |
-| width     | ui     | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/width#syntax) |
+| options.component | ui | true | horizontalRule |
+| options.style | ui | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/border-top-style#syntax) |
+| options.width | ui | false    | [syntax reference](https://developer.mozilla.org/en-US/docs/Web/CSS/width#syntax) |
 
 ## Example
 #### Schema

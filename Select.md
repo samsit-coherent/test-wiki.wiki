@@ -2,8 +2,8 @@
 | Property  | Schema | Required | Value(s)   |
 | --------- | ------ | -------- | ---------- |
 | component | ui     | true     | select |
-| options   | ui     | true     | `Array<{ label: string; value: string \| number }>` |
-| placeholder | ui     | false    | `string` |
+| options.options | ui | true   | `Array<{ label: string; value: string \| number }>` |
+| options.placeholder | ui | false | `string` |
 
 ## Example
 #### Schema
