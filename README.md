@@ -6,11 +6,6 @@
 [![Code Style](https://img.shields.io/badge/code_style-ESLint-5b5be0.svg?logo=eslint)](https://eslint.org/)
 [![Conventional Commits](https://img.shields.io/badge/conventional_commits-1.0.0-yellow.svg)](https://conventionalcommits.org/)
 
-## Table of contents
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-
 ## Installation
 1. Login to [Coherent's private npm registry](https://npm.registry.coherent.com.hk/).
 2. Set up the following npm configuration. You can found your auth token by clicking info icon at the top right corner of private npm registry website.
