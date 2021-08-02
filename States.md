@@ -91,7 +91,7 @@ Assume `Applicant.Gender` and `Company` are required fields.
   "required": ["Applicant", "Company"]
 }
 ```
-If we want `Applicant.Gender` to be required only when `Applicant` exists, then `Applicant` doesn't need to be in the first required array.
+If you want `Applicant.Gender` to be required only when `Applicant` exists, then `Applicant` doesn't need to be in the first required array.
 ```json
 {
   "required": ["Company"]
